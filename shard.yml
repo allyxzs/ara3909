@@ -1,0 +1,10 @@
+name: ara3909
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Savings Starter Guide — interactive guide to savings & goals with worked examples, common traps and frequently asked questions (ARA 3909, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3909:
+    main: src/main.cr
