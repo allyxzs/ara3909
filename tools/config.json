@@ -1,0 +1,33 @@
+{
+ "n": 3909,
+ "name": "Savings Starter Guide",
+ "function": "interactive guide to savings & goals with worked examples, common traps and frequently asked questions",
+ "palette": "#38bdf8",
+ "layout": "ledger",
+ "port": 39090,
+ "defaults": [
+  1000.0,
+  0.67,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1083.43,
+  83.43,
+  120.0,
+  1080.4
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"24\" width=\"84\" height=\"78\" rx=\"8\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"8\"/><path d=\"M18 48 H102 M40 14 V34 M80 14 V34\" stroke=\"#38bdf8\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"70\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"66\" cy=\"70\" r=\"7\" fill=\"#38bdf8\" opacity=\".6\"/><circle cx=\"54\" cy=\"88\" r=\"7\" fill=\"#38bdf8\" opacity=\".8\"/></svg>"
+}
